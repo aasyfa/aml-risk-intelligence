@@ -1,0 +1,75 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+# Virtual environments
+multi_cloud_aml_env/
+.venv/
+venv/
+env/
+# Python testing and code-quality artifacts
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+# Jupyter notebook temporary files
+.ipynb_checkpoints/
+# Streamlit secrets
+.streamlit/secrets.toml
+# Environment and credential files
+.env
+.env.*
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
+# Model files
+*.pt
+*.pth
+*.pkl
+*.pickle
+*.onnx
+*.h5
+*.ckpt
+*.bin
+
+# Keep the fitted runtime artifacts used by the app.
+models/*
+!models/transaction_classifier.joblib
+!models/transaction_anomaly_detector.joblib
+!models/account_risk_model.joblib
+!models/model_registry.json
+
+# Raw, interim, and processed data
+data/raw/*
+data/interim/*
+data/processed/*
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+*.parquet
+# Only the approved cloud-sample pair and evidence may be committed.
+data/cloud_sample/*
+!data/cloud_sample/aml_transactions.parquet
+!data/cloud_sample/aml_account_risk_features.parquet
+!data/cloud_sample/cloud_sample_audit.json
+!data/cloud_sample/aml_cloud_data_validation_report.json
+!data/cloud_sample/aml_data_quality_report.json
+data/.cloud_build_*/
+data/cloud_sample_failed_audit.json
+# Keep the prepared runtime evidence used by the app.
+outputs/*
+!outputs/data_quality/
+!outputs/data_quality/aml_local_data_validation_report.json
+!outputs/data_quality/aml_data_quality_report.json
+!outputs/evaluation/
+!outputs/evaluation/aml_model_metrics.csv
+!outputs/explanations/
+!outputs/explanations/aml_feature_importance.csv
+# Logs
+*.log
+# Operating-system files
+.DS_Store
+Thumbs.db

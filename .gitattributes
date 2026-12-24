@@ -1,0 +1,2 @@
+data/cloud_sample/*.json -text
+data/cloud_sample/*.parquet -text

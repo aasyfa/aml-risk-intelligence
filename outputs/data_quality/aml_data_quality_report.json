@@ -1,0 +1,20 @@
+{
+  "input_rows": 5078345,
+  "output_rows": 5078345,
+  "dropped_rows": 0,
+  "invalid_timestamp_rows": 0,
+  "missing_mandatory_rows": 0,
+  "laundering_rows": 5177,
+  "chunks_processed": 21,
+  "prepared_at_utc": "2026-08-04T02:17:22.788523+00:00",
+  "minimum_timestamp": "2022-09-01T00:00:00",
+  "maximum_timestamp": "2022-09-18T16:18:00",
+  "unique_source_accounts": 496999,
+  "unique_destination_accounts": 420640,
+  "payment_format_count": 7,
+  "payment_currency_count": 15,
+  "account_feature_rows": 515088,
+  "laundering_rate": 0.0010194266045335635,
+  "transactions_output": "C:\\Users\\aasyf\\Projects\\Multi_Cloud_AML_Risk_Engine\\data\\processed\\aml_transactions.parquet",
+  "accounts_output": "C:\\Users\\aasyf\\Projects\\Multi_Cloud_AML_Risk_Engine\\data\\processed\\aml_account_risk_features.parquet"
+}

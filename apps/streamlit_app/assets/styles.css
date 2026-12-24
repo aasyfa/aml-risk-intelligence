@@ -1,0 +1,218 @@
+/* Theme-aware application styling.
+   Custom surfaces inherit values from .streamlit/config.toml. */
+
+.block-container {
+  max-width: 1480px;
+  padding-top: 1.6rem;
+  padding-bottom: 3rem;
+}
+
+.aml-page-header {
+  background:
+    linear-gradient(
+      90deg,
+      var(--st-secondary-background-color),
+      var(--st-background-color)
+    );
+  border: 1px solid var(--st-border-color);
+  border-left: 0.3rem solid var(--st-primary-color);
+  border-radius: var(--st-base-radius);
+  margin-bottom: 1.25rem;
+  padding: 1rem 1.15rem;
+}
+
+.aml-page-header h1 {
+  color: var(--st-heading-color);
+  font-family: var(--st-heading-font);
+  font-size: 2rem;
+  margin: 0.18rem 0 0.35rem;
+}
+
+.aml-page-header p {
+  color: var(--st-text-color);
+  font-family: var(--st-font);
+  font-size: 1rem;
+  margin: 0;
+  max-width: 980px;
+  opacity: 0.78;
+}
+
+.aml-category {
+  color: var(--st-primary-color);
+  font-family: var(--st-font);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.aml-workflow-node {
+  background: var(--st-secondary-background-color);
+  border: 1px solid var(--st-border-color);
+  border-radius: var(--st-base-radius);
+  color: var(--st-text-color);
+  min-height: 92px;
+  padding: 0.85rem 0.55rem;
+  text-align: center;
+}
+
+[data-testid="stMetric"] {
+  background: var(--st-secondary-background-color);
+  border: 1px solid var(--st-border-color);
+  border-radius: var(--st-base-radius);
+  padding: 0.75rem 0.85rem;
+}
+
+[data-testid="stMetricValue"] {
+  color: var(--st-primary-color);
+}
+
+[data-testid="stSidebar"] {
+  border-right: 1px solid var(--st-border-color);
+}
+
+[data-testid="stSidebarNav"] a[aria-current="page"] {
+  background: var(--st-secondary-background-color);
+  border-left: 0.22rem solid var(--st-primary-color);
+}
+
+.stAlert {
+  border-radius: var(--st-base-radius);
+}
+
+
+/* -------------------------------------------------------------------------
+   Typography standard
+   Keep expander/help content aligned with the compact sidebar reading size.
+   ------------------------------------------------------------------------- */
+[data-testid="stExpanderDetails"] p,
+[data-testid="stExpanderDetails"] li,
+[data-testid="stExpanderDetails"] label,
+[data-testid="stExpanderDetails"] small {
+  font-size: 0.88rem !important;
+  line-height: 1.42 !important;
+}
+
+[data-testid="stExpanderDetails"] h4,
+[data-testid="stExpanderDetails"] h5,
+[data-testid="stExpanderDetails"] h6 {
+  font-size: 0.94rem !important;
+  line-height: 1.2 !important;
+  margin-top: 0.3rem !important;
+  margin-bottom: 0.15rem !important;
+}
+
+[data-testid="stExpanderDetails"] ul,
+[data-testid="stExpanderDetails"] ol {
+  margin-top: 0.12rem !important;
+  margin-bottom: 0.3rem !important;
+}
+
+/* -------------------------------------------------------------------------
+   Compact spacing after standalone bold subsection headings inside expanders
+   Examples: What the Chart Shows, Selection Strategy, Source Data, etc.
+   ------------------------------------------------------------------------- */
+
+/* Standalone bold heading rendered as its own Markdown paragraph */
+[data-testid="stExpanderDetails"]
+[data-testid="stMarkdownContainer"] > p:has(> strong:only-child) {
+  margin-top: 0.20rem !important;
+  margin-bottom: 0.04rem !important;
+  line-height: 1.20 !important;
+}
+
+/* Paragraph immediately following that standalone bold heading */
+[data-testid="stExpanderDetails"]
+[data-testid="stMarkdownContainer"] > p:has(> strong:only-child) + p {
+  margin-top: 0 !important;
+}
+
+/* Lists immediately following a standalone bold heading */
+[data-testid="stExpanderDetails"]
+[data-testid="stMarkdownContainer"] > p:has(> strong:only-child) + ul,
+[data-testid="stExpanderDetails"]
+[data-testid="stMarkdownContainer"] > p:has(> strong:only-child) + ol {
+  margin-top: 0.04rem !important;
+}
+
+.aml-help-copy,
+.aml-help-copy p,
+.aml-help-copy li,
+.aml-llm-newspaper,
+.aml-llm-newspaper p,
+.aml-llm-newspaper li {
+  font-size: 0.88rem !important;
+  line-height: 1.42 !important;
+}
+
+.aml-llm-newspaper h4,
+.aml-llm-output-title {
+  color: #2F6F5E;
+  font-size: 0.94rem !important;
+  font-weight: 700;
+  line-height: 1.18;
+}
+
+.aml-llm-newspaper h4 {
+  break-after: avoid-column;
+  margin: 0.2rem 0 0.12rem 0;
+}
+
+.aml-llm-newspaper p {
+  margin: 0.08rem 0 0.42rem 0;
+}
+
+.aml-llm-newspaper ul,
+.aml-llm-newspaper ol {
+  margin: 0.08rem 0 0.42rem 1.08rem;
+  padding-left: 0.25rem;
+}
+
+.aml-llm-newspaper li {
+  break-inside: avoid;
+  margin-bottom: 0.12rem;
+}
+
+.aml-llm-newspaper code {
+  font-size: 0.82rem;
+}
+
+.aml-llm-newspaper {
+  column-count: 2;
+  column-gap: 2.0rem;
+  column-fill: balance;
+}
+
+.aml-llm-newspaper > * {
+  break-inside: auto;
+}
+
+.aml-llm-newspaper h4 {
+  break-inside: avoid;
+}
+
+@media (max-width: 900px) {
+  .aml-llm-newspaper {
+    column-count: 1;
+  }
+}
+
+
+.aml-llm-newspaper-card {
+  background: var(--st-background-color);
+  border: 1px solid var(--st-border-color);
+  border-radius: var(--st-base-radius);
+  box-sizing: border-box;
+  margin-top: 0.12rem;
+  padding: 0.72rem 0.86rem;
+}
+
+
+
+/* Keep the app-controlled Gemini guide title larger than its compact body text. */
+.aml-llm-output-title {
+  color: #2F6F5E !important;
+  font-size: 1.18rem !important;
+  font-weight: 700 !important;
+  line-height: 1.18 !important;
+}

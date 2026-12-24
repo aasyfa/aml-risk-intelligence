@@ -1,0 +1,32 @@
+{
+  "artifact_version": "1.0",
+  "built_at": "2026-08-17T03:10:55.918261+00:00",
+  "models": {
+    "transaction_classifier": {
+      "transaction_classifier_threshold": 0.056935943932126094,
+      "transaction_anomaly_threshold": 0.995,
+      "transaction_population_rows": 5078345,
+      "transaction_development_sample_rows": 208349,
+      "transaction_training_sample_rows": 145844,
+      "transaction_validation_sample_rows": 31252,
+      "transaction_test_sample_rows": 31253,
+      "transaction_negative_sampling_rule": "retain every positive transaction and a deterministic 4% sample of negative transactions",
+      "transaction_split_rule": "chronological 70% train / 15% validation / 15% test",
+      "transaction_test_weighted_rows": 743228.5241273402,
+      "transaction_anomaly_training_normal_rows": 120000,
+      "transaction_outcome_counts_are_weighted": true
+    },
+    "transaction_anomaly_detector": {
+      "transaction_anomaly_threshold": 0.995
+    },
+    "account_risk_model": {
+      "account_model_threshold": 0.7153963487296765,
+      "account_source_rows": 515088,
+      "account_training_rows": 360561,
+      "account_validation_rows": 77263,
+      "account_test_rows": 77264,
+      "account_split_rule": "stratified random 70% train / 15% validation / 15% test",
+      "account_outcome_counts_are_weighted": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+streamlit>=1.52,<2.0
+pandas>=2.2,<3.0
+duckdb>=1.4,<2.0
+pyarrow>=18,<25
+plotly>=6.0,<7.0
+requests>=2.32,<3.0
+joblib>=1.4,<2.0
+scikit-learn==1.8.0
+fastapi>=0.128,<1.0
+uvicorn[standard]>=0.30,<1.0
+pydantic>=2.10,<3.0
+pytest>=8.0,<10.0
+httpx>=0.27,<1.0
+google-genai>=1.0,<2.0
+matplotlib>=3.9,<4.0

@@ -1,0 +1,58 @@
+{
+  "transactions": {
+    "aliases": {
+      "transaction_id": ["transactionid", "transaction_key", "id"],
+      "timestamp": ["time", "datetime", "transaction_time", "transaction_timestamp"],
+      "from_bank": ["source_bank", "origin_bank", "frombank"],
+      "from_account": ["source_account", "origin_account", "account", "fromaccount", "from_account_id"],
+      "to_bank": ["destination_bank", "beneficiary_bank", "tobank"],
+      "to_account": ["destination_account", "beneficiary_account", "account_1", "account.1", "toaccount", "to_account_id"],
+      "amount": ["transaction_amount", "base_amount"],
+      "amount_paid": ["paid_amount", "amountpaid"],
+      "payment_currency": ["paid_currency", "source_currency", "paymentcurrency"],
+      "amount_received": ["received_amount", "amountreceived"],
+      "receiving_currency": ["received_currency", "destination_currency", "receivingcurrency"],
+      "payment_format": ["format", "payment_method", "paymentformat"],
+      "is_laundering": ["laundering_label", "label", "target", "islaundering"],
+      "hour": ["transaction_hour"],
+      "day_of_week": ["weekday", "transaction_weekday"],
+      "is_weekend": ["weekend_flag"],
+      "same_bank": ["same_bank_flag"],
+      "same_account": ["same_account_flag"],
+      "cross_currency": ["cross_currency_flag"],
+      "amount_difference": ["amount_delta"],
+      "conversion_ratio": ["currency_conversion_ratio"],
+      "log_amount_paid": ["log_transaction_amount"],
+      "classification_probability": ["laundering_probability", "prediction_probability", "class_probability"],
+      "predicted_label": ["prediction", "predicted_class"],
+      "anomaly_score": ["outlier_score", "anomaly_probability"],
+      "risk_score": ["transaction_risk_score", "aml_risk_score"],
+      "risk_band": ["risk_level", "risk_category"]
+    }
+  },
+  "accounts": {
+    "aliases": {
+      "account_id": ["account", "account_number", "customer_account"],
+      "bank_id": ["bank", "bank_name"],
+      "total_transactions": ["transaction_count", "transactions", "txn_count"],
+      "outgoing_events": ["outgoing_transaction_count"],
+      "incoming_events": ["incoming_transaction_count"],
+      "total_outgoing_amount": ["total_outflow", "outflow", "outgoing_value"],
+      "total_incoming_amount": ["total_inflow", "inflow", "incoming_value"],
+      "average_outgoing_amount": ["average_outflow"],
+      "average_incoming_amount": ["average_inflow"],
+      "maximum_transaction_amount": ["maximum_amount", "max_transaction_amount"],
+      "unique_counterparties": ["counterparty_count", "unique_partners"],
+      "laundering_transaction_count": ["laundering_count", "labelled_transaction_count"],
+      "cross_currency_transaction_count": ["cross_currency_count"],
+      "cross_bank_transaction_count": ["cross_bank_count"],
+      "first_activity_timestamp": ["first_activity", "first_transaction_timestamp"],
+      "last_activity_timestamp": ["last_activity", "last_transaction_timestamp"],
+      "has_laundering_activity": ["account_label", "target"],
+      "laundering_transaction_rate": ["laundering_rate", "label_rate"],
+      "anomaly_score": ["account_anomaly_score"],
+      "account_risk_score": ["risk_score", "aml_account_risk_score"],
+      "risk_band": ["risk_level", "risk_category"]
+    }
+  }
+}

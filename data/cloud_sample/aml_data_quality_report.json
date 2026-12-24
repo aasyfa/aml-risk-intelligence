@@ -1,0 +1,13 @@
+{
+  "input_rows": 5078345,
+  "output_rows": 996203,
+  "dropped_rows": 0,
+  "intentionally_excluded_by_sampling": 4082142,
+  "minimum_timestamp": "2022-09-01 00:00:00",
+  "maximum_timestamp": "2022-09-18 16:18:00",
+  "account_feature_rows": 369805,
+  "laundering_rows": 1136,
+  "laundering_rate": 0.0011403298323735224,
+  "sampling_note": "Intentional sample exclusion, not rejected or invalid source records.",
+  "prepared_at_utc": "2026-12-20T21:53:25.172460+00:00"
+}

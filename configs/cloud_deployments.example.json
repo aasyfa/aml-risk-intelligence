@@ -1,0 +1,29 @@
+{
+  "providers": {
+    "AWS": {
+      "application_service": "Amazon ECS or App Runner-compatible container hosting",
+      "storage_service": "Amazon S3",
+      "model_service": "FastAPI runtime container",
+      "monitoring_service": "Amazon CloudWatch",
+      "status": "Planned",
+      "application_url": ""
+    },
+    "Microsoft Azure": {
+      "application_service": "Azure Container Apps",
+      "storage_service": "Azure Blob Storage",
+      "model_service": "FastAPI runtime container",
+      "monitoring_service": "Azure Monitor and Application Insights",
+      "status": "Planned",
+      "application_url": ""
+    },
+    "Google Cloud Platform": {
+      "application_service": "Google Cloud Run",
+      "storage_service": "Google Cloud Storage",
+      "model_service": "FastAPI runtime container",
+      "monitoring_service": "Cloud Monitoring and Cloud Logging",
+      "status": "Planned",
+      "application_url": ""
+    }
+  },
+  "evidence": []
+}

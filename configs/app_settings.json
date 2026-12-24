@@ -1,0 +1,62 @@
+{
+  "app_name": "Multi-Cloud AML Risk Intelligence Engine",
+  "app_caption": "Prepared-data analytics, source-aligned filtering, AML investigation with Gemini guidance and Q&A, fitted AML models, explainability, governance, and Streamlit Community Cloud architecture.",
+  "data": {
+    "model_metrics": [
+      "outputs/evaluation/aml_model_metrics.csv",
+      "outputs/evaluation/aml_model_metrics.parquet"
+    ],
+    "feature_importance": [
+      "outputs/explanations/aml_feature_importance.csv",
+      "outputs/explanations/aml_feature_importance.parquet"
+    ],
+    "cloud_config": [
+      "configs/cloud_deployments.json",
+      "configs/cloud_deployments.example.json"
+    ]
+  },
+  "limits": {
+    "default_table_rows": 100,
+    "maximum_table_rows": 500,
+    "distinct_value_limit": 100
+  },
+  "cache": {
+    "ttl_seconds": 900,
+    "max_entries": 48
+  },
+  "api": {
+    "base_url_environment_variable": "AML_API_URL",
+    "timeout_seconds": 20
+  },
+  "data_modes": {
+    "full": {
+      "transactions": [
+        "data/processed/aml_transactions.parquet"
+      ],
+      "accounts": [
+        "data/processed/aml_account_risk_features.parquet"
+      ],
+      "quality_report": [
+        "outputs/data_quality/aml_local_data_validation_report.json",
+        "outputs/data_quality/aml_data_quality_report.json"
+      ],
+      "preparation_report": [
+        "outputs/data_quality/aml_data_quality_report.json"
+      ]
+    },
+    "cloud": {
+      "transactions": [
+        "data/cloud_sample/aml_transactions.parquet"
+      ],
+      "accounts": [
+        "data/cloud_sample/aml_account_risk_features.parquet"
+      ],
+      "quality_report": [
+        "data/cloud_sample/aml_cloud_data_validation_report.json"
+      ],
+      "preparation_report": [
+        "data/cloud_sample/aml_data_quality_report.json"
+      ]
+    }
+  }
+}

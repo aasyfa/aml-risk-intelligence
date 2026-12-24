@@ -1,0 +1,49 @@
+{
+  "package_name": "Multi-Cloud AML Risk Intelligence Engine",
+  "manifest_updated_at": "2026-08-23",
+  "model_registry_built_at": "2026-08-17T03:10:55.918261+00:00",
+  "prepared_data_summary": {
+    "transaction_rows": 5078345,
+    "account_rows": 515088,
+    "transaction_laundering_labels": 5177,
+    "accounts_with_laundering_activity": 6357
+  },
+  "included_runtime_artifacts": [
+    {
+      "path": "models/transaction_classifier.joblib",
+      "size_bytes": 73807,
+      "sha256": "833e2736ccda63b140530fd8190247c14bb03a9c99bda13936ad5077f7af9456"
+    },
+    {
+      "path": "models/transaction_anomaly_detector.joblib",
+      "size_bytes": 2607736,
+      "sha256": "1c3d290a9b0cd08995a5a70338ca4f459d1ed14723d2958a5b83a702a7fa0bc9"
+    },
+    {
+      "path": "models/account_risk_model.joblib",
+      "size_bytes": 1744,
+      "sha256": "d4004f5dea7d5837fec416e3fcbf36f46597f63be90c35298b5588e1e53e6345"
+    },
+    {
+      "path": "models/model_registry.json",
+      "size_bytes": 1384,
+      "sha256": "129b6ff6f7f1426de1ad920d32288bda4db5eeb824dc634fc4ccf5d5e9d43efd"
+    },
+    {
+      "path": "outputs/evaluation/aml_model_metrics.csv",
+      "size_bytes": 2442,
+      "sha256": "22ea4c8334e3ac57ab6142f28b528bddb9c3bafc611ae46c21f76129448371d3"
+    },
+    {
+      "path": "outputs/explanations/aml_feature_importance.csv",
+      "size_bytes": 307644,
+      "sha256": "3b47045c78598fecc0eae28ec6ff07116298e957ce12eefc5aeb4cc31f10002d"
+    },
+    {
+      "path": "outputs/data_quality/aml_local_data_validation_report.json",
+      "size_bytes": 4041,
+      "sha256": "65a1733c42f4444c0ec6f2cb6bae463fac20fbf106183c4c3c0f1ee7e87cae8c"
+    }
+  ],
+  "automated_tests_expected": 11
+}
